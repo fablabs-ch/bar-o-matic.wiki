@@ -38,4 +38,4 @@ Examples
 
 `s:0:0` home position, no load (maybe we just tare the scale)
 
-`s:150:200' carier at position 15cm and 200gr on scale
+`s:150:200` carier at position 15cm and 200gr on scale
