@@ -2,6 +2,8 @@ This page will describe the messages sent and received by the arduino module.
 
 All message ends with a `\n` (new line).
 
+Each command must be acknowledged by sending the same command back on the serial line.
+
 ## Command home
 
 This indicate the arduino that it has to do the homing procedure. After that the position of the carier should be 0mm.
@@ -20,7 +22,7 @@ This command set the position of the carier relative to the home position
 
 `m:{distanceInMm}`
 
-Example
+Examples
 
 `m:0` carrier goes back home
 
@@ -28,4 +30,12 @@ Example
 
 ## Status
 
-TODO
+Each 50ms (configurable) a status message is sent to the serial line. The message should contain the distance of the carrier relative to the home position and the current weight of the load on the carrier.
+
+`s:{distanceInMm}:{weightInGr}`
+
+Examples
+
+`s:0:0` home position, no load (maybe we just tare the scale)
+
+`s:150:200' carier at position 15cm and 200gr on scale
