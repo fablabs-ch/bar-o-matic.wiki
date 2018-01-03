@@ -16,17 +16,17 @@ This command is used by the backend to tare the scale. After a tare, the weight 
 
 `t`
 
-## Command move
+## Command fill
 
-This command set the position of the carier relative to the home position
+This command set the position of the carier relative to the home position and the quantity of the liquid in grams
 
-`m:{distanceInMm}`
+`f:{distanceInMm}:{gr}`
 
 Examples
 
-`m:0` carrier goes back home
+`f:0:0` carrier goes back home
 
-`m:100` carrier goes to 100mm from home
+`f:100:50` carrier goes to 100mm from home and fill 50gr of the liquid
 
 ## Status
 
