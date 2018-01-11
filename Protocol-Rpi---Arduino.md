@@ -18,15 +18,15 @@ This command is used by the backend to tare the scale. After a tare, the weight 
 
 ## Command fill
 
-This command set the position of the carier relative to the home position and the quantity of the liquid in grams
+This command set the position of the carier relative to the home position, the servo to use and the quantity of the liquid in grams
 
-`f:{distanceInMm}:{gr}`
+`f:{distanceInMm}:{servoId}:{gr}`
 
 Examples
 
-`f:0:0` carrier goes back home
+`f:0:0:0` carrier goes back home. Servo is ignored
 
-`f:100:50` carrier goes to 100mm from home and fill 50gr of the liquid
+`f:100:2:50` carrier goes to 100mm from home and fill 50gr of the liquid using the servo 2
 
 ## Status
 
