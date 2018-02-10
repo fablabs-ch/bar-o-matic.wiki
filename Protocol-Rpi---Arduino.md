@@ -28,6 +28,18 @@ Examples
 
 `f:100:2:50` carrier goes to 100mm from home and fill 50gr of the liquid using the servo 2
 
+## Move
+
+Move the carrier to the given position
+
+`m:{distanceInMm}`
+
+## Servo
+
+Set the servo aperture in percent. `0`% means closed, `100`% means full open.
+
+`s:{servoId}:{percentage}`
+
 ## Status
 
 Each 50ms (configurable) a status message is sent to the serial line. The message should contain the distance of the carrier relative to the home position and the current weight of the load on the carrier.
