@@ -30,6 +30,7 @@ Copy the jar from the `target` folder. You can use scp or filezilla.
 
 ```
 sudo mv *.jar /opt/bar-o-matic.jar
+sudo chmod +x /opt/bar-o-matic.jar
 sudo ln -s /opt/bar-o-matic.jar /etc/init.d/bar-o-matic
 ```
 
