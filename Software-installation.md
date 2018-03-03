@@ -7,18 +7,29 @@ mvn clean install
 # On the raspberry
 
 Install raspbian or any other distribution (no UI needed).
-
+## Java
 Install java jre 8+
 ```
 sudo apt-get install oracle-java8-jdk
 ```
-
+## Mongodb
 Install mongodb-server
 
 ```
 sudo apt-get install mongodb-server
 ```
 
-Copy the jar from the `target` folder.
+## Backend server
+
+Copy the jar from the `target` folder. You can use scp or filezilla.
+
+```
+sudo mv *.jar /opt/bar-o-matic.jar
+sudo ln -s /opt/bar-o-matic.jar /etc/init.d/bar-o-matic
+```
+
+Start the server using `service start bar-o-matic`.
+
+You can start automatically the service by running `update-rc.d bar-o-matic defaults`
 
 Work in progress...
