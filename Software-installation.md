@@ -19,6 +19,11 @@ Install mongodb-server
 sudo apt-get install mongodb-server
 ```
 
+## Nginx
+```
+sudo apt-get install nginx
+```
+
 ## Backend server
 
 Copy the jar from the `target` folder. You can use scp or filezilla.
