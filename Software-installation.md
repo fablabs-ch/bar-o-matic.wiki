@@ -13,6 +13,12 @@ Install java jre 8+
 sudo apt-get install oracle-java8-jdk
 ```
 
+Install mongodb-server
+
+```
+sudo apt-get install mongodb-server
+```
+
 Copy the jar from the `target` folder.
 
 Work in progress...
