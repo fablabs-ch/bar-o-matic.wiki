@@ -34,8 +34,8 @@ sudo chmod +x /opt/bar-o-matic.jar
 sudo ln -s /opt/bar-o-matic.jar /etc/init.d/bar-o-matic
 ```
 
-Start the server using `service start bar-o-matic`.
+Start the server using `sudo service start bar-o-matic`.
 
-You can start automatically the service by running `update-rc.d bar-o-matic defaults`
+You can start automatically the service by running `sudo update-rc.d bar-o-matic defaults`
 
 Work in progress...
