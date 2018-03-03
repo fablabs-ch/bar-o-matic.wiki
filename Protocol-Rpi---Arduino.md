@@ -42,9 +42,9 @@ Set the servo aperture in percent. `0`% means closed, `100`% means full open.
 
 ## Status
 
-Each 50ms (configurable) a status message is sent to the serial line. The message should contain the distance of the carrier relative to the home position and the current weight of the load on the carrier.
+Each 50ms (configurable) a status message is sent to the serial line. The message should contain the distance of the carrier relative to the home position, the current weight of the load on the carrier and the pression inside the chamber in milli bar.
 
-`a:{distanceInMm}:{weightInGr}`
+`a:{distanceInMm}:{weightInGr}:{pressionMilliBar}`
 
 Examples
 
