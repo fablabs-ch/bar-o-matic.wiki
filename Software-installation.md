@@ -38,4 +38,8 @@ Start the server using `sudo service start bar-o-matic`.
 
 You can start automatically the service by running `sudo update-rc.d bar-o-matic defaults`
 
+Logs file can be read at `/var/log/bar-o-matic.log`.
+
+The service can take up to 40sec to boot
+
 Work in progress...
