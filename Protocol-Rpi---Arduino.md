@@ -38,7 +38,7 @@ Move the carrier to the given position
 
 Set the servo aperture in percent. `0`% means closed, `100`% means full open.
 
-`s:{servoId}:{percentage}`
+`a:{servoId}:{percentage}`
 
 ## Status
 
