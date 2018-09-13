@@ -40,6 +40,24 @@ Set the servo aperture in percent. `0`% means closed, `100`% means full open.
 
 `a:{servoId}:{percentage}`
 
+## Queue
+
+Queue a liquid to fill (do this only when everything is ready). The queue size is limited. If you queue too much element they will be ignored.
+
+`q:{servoId}:{gramme}`
+
+## Emergency
+
+Stop everything and close the servo
+
+`e`
+
+## Release
+
+Release the stepper motor.
+
+`r`
+
 ## Status
 
 Each 50ms (configurable) a status message is sent to the serial line. The message should contain the distance of the carrier relative to the home position, the current weight of the load on the carrier and the pression inside the chamber in milli bar.
