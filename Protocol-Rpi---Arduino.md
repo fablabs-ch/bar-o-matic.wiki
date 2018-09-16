@@ -46,6 +46,10 @@ Queue a liquid to fill (do this only when everything is ready). The queue size i
 
 `q:{servoId}:{gramme}`
 
+## Clear
+Clear the queue
+`c`
+
 ## Emergency
 
 Stop everything and close the servo
@@ -62,7 +66,7 @@ Release the stepper motor.
 
 Each 50ms (configurable) a status message is sent to the serial line. The message should contain the distance of the carrier relative to the home position, the current weight of the load on the carrier and the pression inside the chamber in milli bar.
 
-`a:{distanceInMm}:{weightInGr}:{pressionMilliBar}`
+`a:{distanceInMm}:{weightInGr}:{pressionMilliBar}:{queuesize}:{fps}`
 
 Examples
 
